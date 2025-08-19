@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MARAD - Shampoo Orgánico</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fffef5;
+      color: #333;
+    }
+
+    header {
+      background-color: #000;
+      color: #ecce1f;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header strong {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: #FFD700;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .carrusel {
+      background-color: #f2f2f2;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    .carrusel img {
+      width: 90%;
+      max-width: 600px;
+      border-radius: 10px;
+    }
+
+    .carrusel button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      background-color: #000;
+      color: #FFD700;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .descripcion-imagen {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .descripcion, .imagen {
+      width: 45%;
+      min-width: 300px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+    }
+
+    .descripcion p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .beneficios {
+      padding: 20px;
+      background-color: #fafafa;
+    }
+
+    .beneficios h3 {
+      text-align: center;
+    }
+
+    .beneficios ul {
+      columns: 2;
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 600px;
+    }
+
+    .beneficios li {
+      padding: 5px 0;
+    }
+
+    .beneficios li::before {
+      content: "✓ ";
+      color: green;
+      font-weight: bold;
+    }
+
+    .ingredientes {
+      padding: 20px;
+      background-color: #f0f0f0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .ingredientes div {
+      width: 30%;
+      min-width: 200px;
+      text-align: center;
+      background-color: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .ingredientes img {
+      border-radius: 5px;
+      width: 100%;
+      height: auto;
+    }
+
+    footer {
+      background-color: #000;
+      color: #FFD700;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div><strong>MARAD</strong></div>
+    <nav>
+      <a href="uso.html">Cómo Usar</a>
+      <a href="contactanos.html">Contáctanos</a>
+    </nav>
+  </header>
+
+  <section class="carrusel">
+    <h2>Conoce nuestro producto</h2>
+    <!-- CARRUSEL -->
+  </section>
+
+  <section class="descripcion-imagen">
+    <div class="descripcion">
+      <h3>Descripción</h3>
+      <p>Descubre el poder del cuidado auténtico con <strong>Shampoo MARAD</strong>, un producto 100% orgánico, hecho en casa con dedicación, ingredientes naturales y el compromiso de ofrecerte lo mejor para tu cabello.<br><br>
+        Elaborado con sábila, romero y una mezcla exclusiva de 7 hierbas, MARAD nutre profundamente, fortalece desde la raíz, estimula el crecimiento capilar y brinda un brillo saludable sin químicos agresivos.<br><br>
+        Libre de parabenos, sulfatos y fragancias artificiales, es ideal para todo tipo de cabello, incluso el más sensible.<br><br>
+        Cada botella está hecha artesanalmente, garantizando calidad, frescura y el toque personal que solo un producto hecho con amor puede ofrecer.
+      </p>
+    </div>
+    <div class="imagen">
+      <h3>Imagen</h3>
+      <img src="botella_hiervas.jpeg" alt="Imagen del producto" width="100%">
+    </div>
+  </section>
+
+  <section class="beneficios">
+    <h3>Beneficios</h3>
+    <ul>
+      <li>Fortalece el cabello</li>
+      <li>100% natural</li>
+      <li>Libre de sulfatos</li>
+      <li>Restaura el brillo</li>
+      <li>Hidratación profunda</li>
+      <li>Estimula el crecimiento</li>
+    </ul>
+  </section>
+
+  <section class="ingredientes">
+    <div>
+      <h4>Sábila</h4>
+      <img src="sabila.jpg" alt="Ingrediente Sábila">
+    </div>
+    <div>
+      <h4>Romero</h4>
+      <img src="romero.jpg" alt="Ingrediente Romero">
+    </div>
+    <div>
+      <h4>Sangre de Grado</h4>
+      <img src="sangre_de_grado.jpg" alt="Ingrediente Sangre de Grado">
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 MARAD Shampoo Orgánico. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
